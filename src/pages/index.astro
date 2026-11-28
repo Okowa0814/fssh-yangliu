@@ -4,11 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>揚流｜林子揚 鳳山高中第六屆校務會議學生代表候選人</title>
-<meta name="description" content="林子揚，鳳山高中學生會第六屆校務會議學生代表候選人。揚流：讓聲音揚起，讓改變流動。">
-<meta property="og:title" content="揚流｜林子揚 校務會議學生代表候選人">
-<meta property="og:description" content="讓聲音揚起，讓改變流動。">
-<meta property="og:image" content="images/hero.jpg">
+<meta name="description" content="林子揚，鳳山高中學生會第六屆校務會議學生代表候選人。票投子揚，鳳中飛翔。">
+<meta name="keywords" content="林子揚,揚流,鳳山高中,鳳山高中學生會,校務會議學生代表,學生代表選舉,9號候選人">
+<meta name="author" content="林子揚">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yangliu.okowa.cc/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <meta name="theme-color" content="#052530">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="揚流｜林子揚">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://yangliu.okowa.cc/">
+<meta property="og:title" content="揚流｜林子揚 校務會議學生代表候選人">
+<meta property="og:description" content="林子揚，鳳山高中學生會第六屆校務會議學生代表候選人。票投子揚，鳳中飛翔。">
+<meta property="og:image" content="https://yangliu.okowa.cc/images/hero.jpg">
+<meta property="og:image:alt" content="林子揚穿著鳳山高中制服">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="揚流｜林子揚 校務會議學生代表候選人">
+<meta name="twitter:description" content="林子揚，鳳山高中學生會第六屆校務會議學生代表候選人。票投子揚，鳳中飛翔。">
+<meta name="twitter:image" content="https://yangliu.okowa.cc/images/hero.jpg">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"林子揚","alternateName":"揚流","description":"鳳山高中學生會第六屆校務會議學生代表候選人，候選號次 9 號。","url":"https://yangliu.okowa.cc/","image":"https://yangliu.okowa.cc/images/hero.jpg","affiliation":{"@type":"EducationalOrganization","name":"鳳山高中"}}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
@@ -735,7 +757,7 @@ if(reduce){
   /* 匯流：釘住，捲動推進河道 */
   if(conf){
     gsap.to(conf.state,{p:1,ease:'none',scrollTrigger:{trigger:'.confluence',start:'top top',end:'+=220%',pin:true,scrub:.6}});
-    gsap.from('.confluence-copy p',{y:40,opacity:0,stagger:.12,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.confluence',start:'top 40%'}});
+    gsap.from('.confluence-copy p',{y:40,opacity:0,stagger:.12,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.confluence',start:'top 40%',toggleActions:'play none none reverse'}});
   }
 
   /* 漂流字帶＋捲動速度傾斜 */
@@ -745,7 +767,7 @@ if(reduce){
   ScrollTrigger.create({onUpdate:s=>{const v=gsap.utils.clamp(-12,12,s.getVelocity()/-250);skewers.forEach(q=>q(v));}});
 
   document.querySelectorAll('[data-rise]').forEach(el=>{
-    gsap.fromTo(split(el),{opacity:0,y:'.35em',filter:'blur(10px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1.2,stagger:.06,ease:'power2.out',clearProps:'filter',scrollTrigger:{trigger:el,start:'top 85%'}});
+    gsap.fromTo(split(el),{opacity:0,y:'.35em',filter:'blur(10px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1.2,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 85%',toggleActions:'play none none reverse'}});
   });
 
   /* 投票標語：字一個個浮起，並持續有潮水色澤流動 */
@@ -753,21 +775,21 @@ if(reduce){
   if(voteTitle){
     const chars=split(voteTitle);
     gsap.set(chars,{backgroundPosition:'0 0'});
-    gsap.fromTo(chars,{opacity:0,y:'.6em',rotateX:-60,filter:'blur(14px)'},{opacity:1,y:0,rotateX:0,filter:'blur(0px)',duration:1.1,stagger:.045,ease:'power3.out',clearProps:'filter',scrollTrigger:{trigger:voteTitle,start:'top 85%'}});
+    gsap.fromTo(chars,{opacity:0,y:'.6em',rotateX:-60,filter:'blur(14px)'},{opacity:1,y:0,rotateX:0,filter:'blur(0px)',duration:1.1,stagger:.045,ease:'power3.out',scrollTrigger:{trigger:voteTitle,start:'top 85%',toggleActions:'play none none reverse'}});
     gsap.to(chars,{backgroundPosition:'0 100%',duration:6,ease:'sine.inOut',repeat:-1,yoyo:true});
   }
 
   /* 日期與投票口號：逐字浮現，與標語呼應但稍微延後進場 */
   document.querySelectorAll('.vote-date,.vote-cta-text').forEach(el=>{
-    gsap.fromTo(split(el),{opacity:0,y:'.5em',filter:'blur(8px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1,stagger:.03,ease:'power2.out',clearProps:'filter',scrollTrigger:{trigger:'.vote-when',start:'top 90%'}});
+    gsap.fromTo(split(el),{opacity:0,y:'.5em',filter:'blur(8px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1,stagger:.03,ease:'power2.out',scrollTrigger:{trigger:'.vote-when',start:'top 90%',toggleActions:'play none none reverse'}});
   });
 
   gsap.utils.toArray('.reach').forEach(r=>{
     const fig=r.querySelector('.reach-photo'),img=fig.querySelector('img');
-    gsap.fromTo(fig,{clipPath:'inset(100% 0 0 0 round 1.25rem)'},{clipPath:'inset(0% 0 0 0 round 1.25rem)',duration:1.4,ease:'power3.inOut',scrollTrigger:{trigger:fig,start:'top 82%'}});
+    gsap.fromTo(fig,{clipPath:'inset(100% 0 0 0 round 1.25rem)'},{clipPath:'inset(0% 0 0 0 round 1.25rem)',duration:1.4,ease:'power3.inOut',scrollTrigger:{trigger:fig,start:'top 82%',toggleActions:'play none none reverse'}});
     gsap.fromTo(img,{yPercent:-7},{yPercent:7,ease:'none',scrollTrigger:{trigger:fig,start:'top bottom',end:'bottom top',scrub:true}});
     gsap.fromTo(r.querySelector('.reach-mark'),{y:80},{y:-80,ease:'none',scrollTrigger:{trigger:r,start:'top bottom',end:'bottom top',scrub:true}});
-    gsap.from(r.querySelectorAll('.reach-body p, .reach-body li'),{y:20,opacity:0,duration:.7,stagger:.08,ease:'power2.out',scrollTrigger:{trigger:r,start:'top 70%'}});
+    gsap.from(r.querySelectorAll('.reach-body p, .reach-body li'),{y:20,opacity:0,duration:.7,stagger:.08,ease:'power2.out',scrollTrigger:{trigger:r,start:'top 70%',toggleActions:'play none none reverse'}});
   });
 
   gsap.utils.toArray('.reel').forEach(reel=>{
@@ -778,20 +800,30 @@ if(reduce){
   gsap.set('.record .rule',{scaleX:0});
   gsap.set('.record p span',{yPercent:110});
   gsap.set('.record .tag',{opacity:0,x:-14});
-  ScrollTrigger.batch('.record li',{start:'top 90%',once:true,interval:.1,onEnter:rows=>{
-    const tl=gsap.timeline();
-    rows.forEach((li,i)=>{const at=i*.22;
-      tl.to(li.querySelector('.rule'),{scaleX:1,duration:1,ease:'power3.inOut'},at)
-        .to(li.querySelector('p span'),{yPercent:0,duration:.9,ease:'power3.out'},at+.15)
-        .to(li.querySelector('.tag'),{opacity:1,x:0,duration:.6,ease:'power2.out'},at+.3);});
-  }});
+  ScrollTrigger.batch('.record li',{start:'top 90%',interval:.1,
+    onEnter:rows=>rows.forEach(li=>{
+      let tl=li._tl;
+      if(!tl){tl=gsap.timeline({paused:true});
+        tl.to(li.querySelector('.rule'),{scaleX:1,duration:1,ease:'power3.inOut'})
+          .to(li.querySelector('p span'),{yPercent:0,duration:.9,ease:'power3.out'},.15)
+          .to(li.querySelector('.tag'),{opacity:1,x:0,duration:.6,ease:'power2.out'},.3);
+        li._tl=tl;}
+      tl.play();
+    }),
+    onLeaveBack:rows=>rows.forEach(li=>li._tl&&li._tl.reverse())
+  });
   gsap.set('.bonus-card .rule',{scaleX:0});
-  ScrollTrigger.batch('.bonus-card',{start:'top 88%',once:true,interval:.1,onEnter:rows=>{
-    const tl=gsap.timeline();
-    rows.forEach((li,i)=>{const at=i*.3;
-      tl.to(li.querySelector('.rule'),{scaleX:1,duration:1.1,ease:'power3.inOut'},at)
-        .from(li.querySelectorAll('h4,p'),{opacity:0,y:30,duration:.9,stagger:.1,ease:'power3.out'},at+.2);});
-  }});
+  ScrollTrigger.batch('.bonus-card',{start:'top 88%',interval:.1,
+    onEnter:rows=>rows.forEach(li=>{
+      let tl=li._tl;
+      if(!tl){tl=gsap.timeline({paused:true});
+        tl.to(li.querySelector('.rule'),{scaleX:1,duration:1.1,ease:'power3.inOut'})
+          .from(li.querySelectorAll('h4,p'),{opacity:0,y:30,duration:.9,stagger:.1,ease:'power3.out'},.2);
+        li._tl=tl;}
+      tl.play();
+    }),
+    onLeaveBack:rows=>rows.forEach(li=>li._tl&&li._tl.reverse())
+  });
   gsap.fromTo('.vote-bg',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'.vote',start:'top bottom',end:'bottom top',scrub:true}});
 
   (document.fonts?document.fonts.ready:Promise.resolve()).then(ready);
