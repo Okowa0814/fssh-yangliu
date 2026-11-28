@@ -172,7 +172,7 @@ main>section{position:relative}
 @media (max-width:820px){.bonus-card{grid-template-columns:minmax(0,1fr);gap:.5rem;padding:1.6rem 0}}
 
 /* ---------- vote ---------- */
-.vote{min-height:100vh;display:grid;align-items:end;overflow:hidden;padding:0 var(--pad) 3.5rem}
+.vote{min-height:100vh;display:grid;align-items:end;overflow:hidden;padding:0 var(--pad) clamp(5rem,14vh,8rem)}
 .vote-bg{position:absolute;inset:-12% 0;z-index:0}
 .vote-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .vote-haze{display:none}
@@ -376,7 +376,7 @@ main>section{position:relative}
     <div class="vote-haze" aria-hidden="true"><img src="images/night.jpg" alt="" loading="lazy"></div>
     <div class="vote-bg" aria-hidden="true"><img src="images/night.jpg" alt="" loading="lazy"></div>
     <div class="vote-inner">
-      <h2 id="vote-title" class="vote-title">讓聲音揚起，<br>讓改變流動。</h2>
+      <h2 id="vote-title" class="vote-title">票投子揚，<br>鳳中飛翔。</h2>
       <div class="vote-when">
         <p class="vote-date"><span>11</span><i>.</i><span>30</span></p>
         <div class="vote-cta">
@@ -757,6 +757,11 @@ if(reduce){
     gsap.to(chars,{backgroundPosition:'0 100%',duration:6,ease:'sine.inOut',repeat:-1,yoyo:true});
   }
 
+  /* 日期與投票口號：逐字浮現，與標語呼應但稍微延後進場 */
+  document.querySelectorAll('.vote-date,.vote-cta-text').forEach(el=>{
+    gsap.fromTo(split(el),{opacity:0,y:'.5em',filter:'blur(8px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1,stagger:.03,ease:'power2.out',clearProps:'filter',scrollTrigger:{trigger:'.vote-when',start:'top 90%'}});
+  });
+
   gsap.utils.toArray('.reach').forEach(r=>{
     const fig=r.querySelector('.reach-photo'),img=fig.querySelector('img');
     gsap.fromTo(fig,{clipPath:'inset(100% 0 0 0 round 1.25rem)'},{clipPath:'inset(0% 0 0 0 round 1.25rem)',duration:1.4,ease:'power3.inOut',scrollTrigger:{trigger:fig,start:'top 82%'}});
@@ -788,7 +793,6 @@ if(reduce){
         .from(li.querySelectorAll('h4,p'),{opacity:0,y:30,duration:.9,stagger:.1,ease:'power3.out'},at+.2);});
   }});
   gsap.fromTo('.vote-bg',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'.vote',start:'top bottom',end:'bottom top',scrub:true}});
-  gsap.from('.vote-when > *',{y:24,opacity:0,duration:.9,stagger:.15,ease:'power2.out',scrollTrigger:{trigger:'.vote-when',start:'top 90%'}});
 
   (document.fonts?document.fonts.ready:Promise.resolve()).then(ready);
   addEventListener('load',ready);
