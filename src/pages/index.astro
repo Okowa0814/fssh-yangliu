@@ -307,7 +307,7 @@ main>section{position:relative}
     <canvas aria-hidden="true"></canvas>
     <span class="flow-label trunk" data-i="3">校務會議</span>
     <div class="confluence-copy">
-      <h2 id="conf-title" data-rise>三個年級，<br>匯成一條河。</h2>
+      <h2 id="conf-title">三個年級，<br>匯成一條河。</h2>
       <p>一個人的意見是一滴水；高一、高二、高三的聲音匯在一起，才流得進校務會議。</p>
     </div>
   </section>
@@ -757,7 +757,8 @@ if(reduce){
   /* 匯流：釘住，捲動推進河道 */
   if(conf){
     gsap.to(conf.state,{p:1,ease:'none',scrollTrigger:{trigger:'.confluence',start:'top top',end:'+=220%',pin:true,scrub:.6}});
-    gsap.from('.confluence-copy p',{y:40,opacity:0,stagger:.12,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.confluence',start:'top 40%',toggleActions:'play none none reverse'}});
+    gsap.fromTo(split(document.getElementById('conf-title')),{opacity:0,y:'.35em',filter:'blur(10px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1.2,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:'.confluence',start:'top 90%',toggleActions:'play none none reverse'}});
+    gsap.from('.confluence-copy p',{y:40,opacity:0,stagger:.12,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.confluence',start:'top 70%',toggleActions:'play none none reverse'}});
   }
 
   /* 漂流字帶＋捲動速度傾斜 */
