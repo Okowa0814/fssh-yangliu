@@ -71,15 +71,15 @@ main>section{position:relative}
 .hero-word .ch span{display:block;background:linear-gradient(180deg,var(--foam) 0%,var(--current) 40%,var(--tide) 72%,rgba(18,112,122,0) 100%);background-size:100% 260%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:tide 9s ease-in-out infinite alternate}
 .hero-word .ch:nth-child(2) span{animation-delay:-3s}
 @keyframes tide{to{background-position:0 100%}}
-.hero-person{position:absolute;left:0;right:0;bottom:-20%;z-index:2;height:112%;aspect-ratio:871/1676;margin:0 auto;pointer-events:none}
+.hero-person{position:absolute;left:0;right:0;bottom:-40%;z-index:2;height:112%;aspect-ratio:871/1676;margin:0 auto;pointer-events:none}
 .hero-person img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 30px 60px rgba(2,20,26,.55)) drop-shadow(0 0 40px rgba(70,194,181,.18))}
 .hero-glow{position:absolute;left:50%;bottom:-10%;width:min(80vw,900px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(70,194,181,.35),rgba(70,194,181,0) 62%);z-index:1;pointer-events:none}
 .hero-meta{position:absolute;z-index:5;left:var(--pad);bottom:clamp(2.5rem,9vh,6rem);max-width:28rem}
 .hero-role{margin:0 0 .4rem;font-size:clamp(.95rem,1.25vw,1.1rem);line-height:1.7;color:rgba(228,243,239,.88);text-shadow:0 1px 12px rgba(5,37,48,.9)}
 .hero-name{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(3rem,6.6vw,6.4rem);line-height:1.05;letter-spacing:.1em;text-shadow:0 4px 30px rgba(5,37,48,.85)}
 .hero-side{position:absolute;z-index:5;right:var(--pad);bottom:clamp(2.5rem,9vh,6rem);display:flex;flex-direction:column;align-items:flex-end;gap:1rem}
-.hero-no{display:inline-flex;align-items:baseline;gap:.4rem;margin:0;padding:.4rem 1.2rem;border:1.5px solid var(--dawn);border-radius:999px;color:var(--dawn);font-weight:700;font-size:1.05rem;background:rgba(5,37,48,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.hero-no b{font-family:var(--serif);font-size:1.7rem;line-height:1}
+.hero-no{display:inline-flex;align-items:baseline;gap:.6rem;margin:0;padding:.7rem 1.9rem;border-radius:999px;color:var(--dawn);font-weight:700;font-size:1.7rem;}
+.hero-no b{font-family:var(--serif);font-size:9rem;line-height:1}
 .scroll-cue{font-size:.9rem;text-decoration:none;opacity:.85;display:flex;align-items:center;gap:.6rem;text-shadow:0 1px 10px rgba(5,37,48,.9)}
 .scroll-cue::after{content:"";width:1.5px;height:2.2rem;background:linear-gradient(var(--foam),transparent);animation:drip 2.2s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -168,17 +168,18 @@ main>section{position:relative}
 @media (min-width:821px){.vote-bg{left:52%;z-index:1;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}.vote-haze{display:block;position:absolute;top:0;bottom:0;left:18%;right:0;z-index:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 75%);mask-image:linear-gradient(90deg,transparent 0%,#000 75%)}.vote-haze img{width:100%;height:100%;object-fit:cover;object-position:0% 0%;filter:blur(36px) brightness(.85) saturate(1.15);transform:scale(2.4);transform-origin:0 8%}.vote-bg img{object-position:50% 22%;filter:brightness(1.18) contrast(1.06) saturate(1.05)}.vote-bg::after{background:linear-gradient(180deg,var(--abyss) 0%,rgba(5,37,48,0) 20%,rgba(5,37,48,0) 72%,var(--abyss) 100%)}}
 .vote-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--abyss) 0%,rgba(5,37,48,.35) 35%,rgba(5,37,48,.55) 60%,var(--abyss) 100%)}
 .vote-inner{max-width:60rem}
-.vote h2{margin:0 0 2rem;font-family:var(--serif);font-weight:900;font-size:clamp(2.6rem,7.5vw,6.5rem);line-height:1.25}
-.vote-when{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
-.vote-when span{font-family:var(--serif);font-weight:900;font-size:clamp(1.4rem,3vw,2.4rem);line-height:1.4}
-.vote-when strong{font-family:var(--serif);font-size:clamp(1.8rem,3.5vw,2.6rem);color:var(--dawn)}
-.site-foot{position:relative;z-index:2;padding:2.5rem var(--pad);font-size:.85rem;color:rgba(228,243,239,.6);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid rgba(70,194,181,.15)}
+.vote h2{margin:0 0 2.5rem;font-family:var(--serif);font-weight:900;font-size:clamp(2.6rem,7.5vw,6.5rem);line-height:1.25;overflow:hidden;perspective:600px}
+.vote-title .c{display:inline-block;background:linear-gradient(180deg,var(--foam) 0%,var(--current) 45%,var(--tide) 100%);background-size:100% 220%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.vote-when{display:flex;flex-wrap:wrap;align-items:center;gap:1.75rem 2.25rem}
+.vote-date{display:flex;align-items:baseline;gap:.08em;margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(3.2rem,7vw,5.6rem);line-height:1;color:var(--dawn)}
+.vote-date i{font-style:normal;opacity:.45;font-size:.6em}
+.vote-cta{display:flex;align-items:center;padding:.8rem 1.8rem;border-radius:999px;background:rgba(5,37,48,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.vote-cta-text{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--dawn)}
 
 .c{display:inline-block;white-space:pre}
 
 @media (max-width:820px){
   body{font-size:1.0625rem}
-  .site-head nav a:nth-child(1){display:none}
   .hero-word{font-size:44vw;top:5rem}
   .hero-person{height:92%;bottom:-12%}
   .hero-meta{bottom:1.75rem;max-width:62vw}
@@ -210,9 +211,9 @@ main>section{position:relative}
 <div class="cursor" aria-hidden="true"></div>
 
 <header class="site-head" id="top">
-  <a class="brand" href="#top">林子揚</a>
+  <a class="brand" href="#top">揚流</a>
   <nav aria-label="頁面導覽">
-    <a href="#manifesto">揚流</a>
+    <a href="#top">揚流</a>
     <a href="#platform">政見</a>
     <a href="#about">認識他</a>
     <a href="#vote">投票</a>
@@ -223,7 +224,7 @@ main>section{position:relative}
   <svg class="river" id="river" aria-hidden="true">
     <defs>
       <linearGradient id="riverGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#46C2B5"/><stop offset=".7" stop-color="#46C2B5"/><stop offset="1" stop-color="#F3C44F"/>
+        <stop offset="0" stop-color="#46C2B5"/><stop offset="1" stop-color="#46C2B5"/>
       </linearGradient>
     </defs>
     <path class="bed"/><path class="flow"/><circle class="drop" r="5"/>
@@ -351,20 +352,21 @@ main>section{position:relative}
     <div class="vote-haze" aria-hidden="true"><img src="images/night.jpg" alt="" loading="lazy"></div>
     <div class="vote-bg" aria-hidden="true"><img src="images/night.jpg" alt="" loading="lazy"></div>
     <div class="vote-inner">
-      <h2 id="vote-title" data-rise>讓聲音揚起，<br>讓改變流動。</h2>
-      <div class="vote-when"><strong>11 月 30 日</strong><span>校務會議學生代表選舉，請投 9 號 林子揚</span></div>
+      <h2 id="vote-title" class="vote-title">讓聲音揚起，<br>讓改變流動。</h2>
+      <div class="vote-when">
+        <p class="vote-date"><span>11</span><i>.</i><span>30</span></p>
+        <div class="vote-cta">
+          <p class="vote-cta-text">請投 9 號林子揚</p>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<footer class="site-foot">
-  <span>鳳山高中學生會 第六屆校務會議學生代表選舉</span>
-  <span>候選人 林子揚</span>
-</footer>
 
-<script src="js/gsap.min.js"></script>
-<script src="js/ScrollTrigger.min.js"></script>
-<script src="js/three.min.js"></script>
+<script is:inline src="/js/gsap.min.js"></script>
+<script is:inline src="/js/ScrollTrigger.min.js"></script>
+<script is:inline src="/js/three.min.js"></script>
 <script>
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -381,6 +383,12 @@ document.querySelectorAll('.wave path').forEach(p=>{
 const head=document.querySelector('.site-head');
 const onScroll=()=>head.classList.toggle('is-scrolled',scrollY>40);
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* #top 是 position:fixed 的導覽列本身，瀏覽器內建的錨點捲動會誤判成「已經在畫面上」而不動，改成手動捲回頂端 */
+document.querySelectorAll('a[href="#top"]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+}));
 
 /* 共用滑鼠位置（-1~1） */
 const mouse={x:0,y:0,tx:0,ty:0};
@@ -399,7 +407,7 @@ function heroScene(){
   const state={rise:0,scroll:0,burst:1};
 
   /* 人物：去背照片放進 3D 場景，站在海裡，下半身被真正的水面遮住 */
-  const PH=6.8,PW=PH*871/1676,SINK=-1.05;
+  const PH=6.8,PW=PH*871/1676,SINK=-1.6;
   const tex=new THREE.TextureLoader().load('images/hero-cut.webp',()=>{document.querySelector('.hero').classList.add('gl-on');});
   tex.anisotropy=4;
   const person=new THREE.Mesh(new THREE.PlaneGeometry(PW,PH),new THREE.MeshBasicMaterial({map:tex,color:new THREE.Color('#e9f4f1'),transparent:true,alphaTest:.45,depthWrite:true}));
@@ -637,14 +645,21 @@ function split(el){
 /* 河流線 */
 const river=document.getElementById('river'),main=document.querySelector('main');
 const bed=river.querySelector('.bed'),flow=river.querySelector('.flow'),drop=river.querySelector('.drop');
-let riverST=null,len=0;
-function paint(p){flow.style.strokeDashoffset=len*(1-p);const pt=flow.getPointAtLength(Math.max(.01,len*p));drop.setAttribute('cx',pt.x);drop.setAttribute('cy',pt.y);}
+let riverST=null,len=0,voteFrac=1;
+function paint(p){
+  const vp=Math.min(1,p/voteFrac);
+  flow.style.strokeDashoffset=len*(1-vp);
+  const pt=flow.getPointAtLength(Math.max(.01,len*vp));
+  drop.setAttribute('cx',pt.x);drop.setAttribute('cy',pt.y);
+  drop.style.opacity=p>=voteFrac?0:1;
+}
 function buildRiver(){
   const w=main.clientWidth,full=main.scrollHeight,mobile=w<820;
   const vote=document.querySelector('.vote'),h=full,vTop=vote.offsetTop;
+  voteFrac=vTop/h;
   river.setAttribute('viewBox',`0 0 ${w} ${h}`);river.style.height=h+'px';
   const xs=mobile?[.06,.94]:[.1,.9],step=mobile?620:880;let y=0,x=w*.5,d=`M${x} 0`,i=0;
-  while(y<h){const ny=Math.min(y+step,h),nx0=w*xs[i%2]+(i%3)*w*.04,nx=(!mobile&&ny>vTop-step*.9)?Math.min(nx0,w*.34):nx0;d+=` C${x} ${y+step*.55} ${nx} ${ny-step*.55} ${nx} ${ny}`;x=nx;y=ny;i++;}
+  while(y<vTop){const ny=Math.min(y+step,vTop),nx=w*xs[i%2]+(i%3)*w*.04;d+=` C${x} ${y+step*.55} ${nx} ${ny-step*.55} ${nx} ${ny}`;x=nx;y=ny;i++;}
   bed.setAttribute('d',d);flow.setAttribute('d',d);len=flow.getTotalLength();flow.style.strokeDasharray=len;
   if(riverST)riverST.kill();
   if(reduce){flow.style.strokeDashoffset=0;drop.style.display='none';return;}
@@ -699,6 +714,15 @@ if(reduce){
   document.querySelectorAll('[data-rise]').forEach(el=>{
     gsap.fromTo(split(el),{opacity:0,y:'.35em',filter:'blur(10px)'},{opacity:1,y:0,filter:'blur(0px)',duration:1.2,stagger:.06,ease:'power2.out',clearProps:'filter',scrollTrigger:{trigger:el,start:'top 85%'}});
   });
+
+  /* 投票標語：字一個個浮起，並持續有潮水色澤流動 */
+  const voteTitle=document.querySelector('.vote-title');
+  if(voteTitle){
+    const chars=split(voteTitle);
+    gsap.set(chars,{backgroundPosition:'0 0'});
+    gsap.fromTo(chars,{opacity:0,y:'.6em',rotateX:-60,filter:'blur(14px)'},{opacity:1,y:0,rotateX:0,filter:'blur(0px)',duration:1.1,stagger:.045,ease:'power3.out',clearProps:'filter',scrollTrigger:{trigger:voteTitle,start:'top 85%'}});
+    gsap.to(chars,{backgroundPosition:'0 100%',duration:6,ease:'sine.inOut',repeat:-1,yoyo:true});
+  }
 
   gsap.utils.toArray('.reach').forEach(r=>{
     const fig=r.querySelector('.reach-photo'),img=fig.querySelector('img');
